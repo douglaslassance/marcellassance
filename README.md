@@ -1,6 +1,6 @@
 # marcellassance.fr
 
-## Pre-requisites
+## Requirements
 
 * [Node.js](https://nodejs.org/) >= 25.2.1
 
